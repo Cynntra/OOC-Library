@@ -1,0 +1,30 @@
+name: Auto‑upload OOC content
+on:
+  push:
+    branches: [main]   # run when new commits land on main; adjust as needed
+
+permissions: write-all  # grant full write access to GITHUB_TOKEN [oai_citation:3‡docs.github.com](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#:~:text=pages%3A%20read%7Cwrite%7Cnone%20pull)
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      # TODO: Build or copy your OOC output into the repo here.
+      # For example, generate documentation from this project and move it to a docs folder.
+      - name: Prepare OOC artifacts
+        run: |
+          mkdir -p output
+          cp -r path/to/generated/content output/
+
+      # Commit and push the new files back to the repo
+      - name: Commit & push changes
+        uses: actions-js/push@v1.5
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          branch: main
+          message: "chore: auto‑upload OOC content"
