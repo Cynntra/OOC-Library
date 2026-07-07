@@ -1,0 +1,49 @@
+name: Rebuild Library Index
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "library/projects/**"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild index
+        run: python tools/ooc.py index library
+      - name: Open or refresh index pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          if git diff --quiet -- library/index.json; then
+            echo "Index is already current."
+            exit 0
+          fi
+
+          branch="automation/library-index"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add library/index.json
+          git commit -m "Rebuild library index"
+          git push --force-with-lease origin "$branch"
+
+          gh pr create \
+            --base main \
+            --head "$branch" \
+            --title "Rebuild library index" \
+            --body "Automated catalog refresh after project package changes." \
+            || gh pr edit "$branch" --body "Automated catalog refresh after project package changes."

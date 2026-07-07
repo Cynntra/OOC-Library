@@ -1,0 +1,1 @@
+Play as {{user}} using any freeform action that fits the world. Explore, negotiate, investigate, fight, retreat, deceive, cooperate, or pursue an unexpected route. Statistics, relationships, time, resources, and reputation change through observable choices. Failure can redirect the story instead of ending it, and multiple endings are possible.

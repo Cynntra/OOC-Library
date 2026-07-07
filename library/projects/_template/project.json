@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "slug": "_template",
+  "title": "OOC Project Template",
+  "status": "template",
+  "creation_mode": "FULL PACKAGE",
+  "genre": "OTHER",
+  "subgenres": [],
+  "content_rating": "13+",
+  "tone": "Controlled, interactive, and consequence-driven",
+  "user_role": "{{user}} occupies the project-defined player role.",
+  "central_conflict": "Replace with the central conflict.",
+  "updated_at": "2026-07-07",
+  "character_limits": {
+    "story_description": 2000,
+    "prologue": 2000,
+    "opening_scene": 2000,
+    "play_guide": 1000,
+    "response_suggestion": 400
+  },
+  "modules": {
+    "story_description": "modules/story-description.md",
+    "prologue": "modules/prologue.md",
+    "opening_scene": "modules/opening-scene.md",
+    "play_guide": "modules/play-guide.md",
+    "response_suggestions": "modules/response-suggestions.json",
+    "statistics": "modules/statistics.json",
+    "characters": "modules/characters.json",
+    "endings": "modules/endings.json",
+    "continuity_ledger": "modules/continuity-ledger.json",
+    "image_prompts": "modules/image-prompts.json",
+    "qa_report": "modules/qa-report.md"
+  }
+}

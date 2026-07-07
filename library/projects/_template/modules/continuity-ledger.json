@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "confirmed_canon": [],
+  "user_approved_details": [],
+  "character_states": {},
+  "relationship_states": {},
+  "statistic_defaults": {
+    "Money": 100,
+    "Vitality": 80,
+    "Resolve": 50,
+    "Reputation": 0,
+    "Insight": 20,
+    "Influence": 10,
+    "Exposure": 5
+  },
+  "known_secrets": [],
+  "public_knowledge": [],
+  "timeline": [],
+  "location_states": {},
+  "unresolved_plot_threads": [],
+  "ending_flags": {},
+  "prohibited_contradictions": [],
+  "revision_log": []
+}

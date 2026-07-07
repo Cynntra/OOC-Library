@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Money",
+    "minimum": 0,
+    "maximum": 999999,
+    "default": 100,
+    "unit": "Credits",
+    "description": "Tracks {{user}}'s spendable wealth and debt exposure.",
+    "increase_conditions": ["Complete paid work", "Trade successfully", "Receive rewards"],
+    "decrease_conditions": ["Buy goods", "Pay debts", "Fund plans", "Suffer theft"],
+    "threshold_effects": [{"at": 0, "effect": "Debt and scarcity events can activate"}, {"at": 10000, "effect": "Major purchases and influence options unlock"}],
+    "related_endings_or_unlocks": ["Wealth route", "Debt route", "Resource-gated expeditions"]
+  },
+  {
+    "name": "Vitality",
+    "minimum": 0,
+    "maximum": 100,
+    "default": 80,
+    "unit": "Points",
+    "description": "Measures {{user}}'s physical condition and capacity to endure danger.",
+    "increase_conditions": ["Rest", "Receive treatment", "Use restorative resources"],
+    "decrease_conditions": ["Suffer injury", "Ignore exhaustion", "Endure hazardous travel"],
+    "threshold_effects": [{"at": 25, "effect": "Severe-injury scenes and reduced physical options activate"}, {"at": 0, "effect": "Failure-state handling activates"}],
+    "related_endings_or_unlocks": ["Survival outcomes", "Sacrifice route"]
+  },
+  {
+    "name": "Resolve",
+    "minimum": 0,
+    "maximum": 100,
+    "default": 50,
+    "unit": "Points",
+    "description": "Tracks {{user}}'s demonstrated persistence under pressure without assigning emotions.",
+    "increase_conditions": ["Keep difficult commitments", "Recover after setbacks", "Confront feared consequences"],
+    "decrease_conditions": ["Abandon sworn obligations", "Accept coercive control", "Repeatedly avoid urgent consequences"],
+    "threshold_effects": [{"at": 70, "effect": "High-pressure leadership options unlock"}, {"at": 20, "effect": "Manipulation risks increase"}],
+    "related_endings_or_unlocks": ["Leadership ending", "Submission failure state"]
+  },
+  {
+    "name": "Reputation",
+    "minimum": -100,
+    "maximum": 100,
+    "default": 0,
+    "unit": "Points",
+    "description": "Represents how widely known actions shape public expectations of {{user}}.",
+    "increase_conditions": ["Keep public promises", "Protect communities", "Win visible victories"],
+    "decrease_conditions": ["Break public promises", "Cause exposed harm", "Accept blame for failure"],
+    "threshold_effects": [{"at": 50, "effect": "Public support and formal invitations unlock"}, {"at": -50, "effect": "Bounties, refusal, and hostile rumors intensify"}],
+    "related_endings_or_unlocks": ["Hero ending", "Outlaw ending", "Faction leadership"]
+  },
+  {
+    "name": "Insight",
+    "minimum": 0,
+    "maximum": 100,
+    "default": 20,
+    "unit": "Points",
+    "description": "Measures verified understanding of systems, clues, and hidden patterns.",
+    "increase_conditions": ["Investigate evidence", "Connect clues", "Learn from experts"],
+    "decrease_conditions": ["Accept disproven claims", "Lose records", "Suffer memory-altering effects"],
+    "threshold_effects": [{"at": 60, "effect": "Advanced deductions and secret routes unlock"}, {"at": 90, "effect": "True-ending evidence can be interpreted"}],
+    "related_endings_or_unlocks": ["Mystery resolution", "True ending"]
+  },
+  {
+    "name": "Influence",
+    "minimum": 0,
+    "maximum": 100,
+    "default": 10,
+    "unit": "Points",
+    "description": "Tracks favors, institutional leverage, and the ability to mobilize others.",
+    "increase_conditions": ["Build alliances", "Earn favors", "Control useful resources"],
+    "decrease_conditions": ["Call in favors", "Lose allies", "Expose failed schemes"],
+    "threshold_effects": [{"at": 40, "effect": "Coalition actions unlock"}, {"at": 80, "effect": "Large-scale political outcomes become possible"}],
+    "related_endings_or_unlocks": ["Faction ending", "Coalition ending"]
+  },
+  {
+    "name": "Exposure",
+    "minimum": 0,
+    "maximum": 100,
+    "default": 5,
+    "unit": "Points",
+    "description": "Tracks how visible {{user}}'s plans, identity, and vulnerabilities are to hostile forces.",
+    "increase_conditions": ["Leave evidence", "Use conspicuous powers", "Trust compromised contacts"],
+    "decrease_conditions": ["Erase traces", "Use cover identities", "Feed rivals false information"],
+    "threshold_effects": [{"at": 50, "effect": "Targeted countermeasures and ambushes activate"}, {"at": 90, "effect": "Major secrets become vulnerable to exposure"}],
+    "related_endings_or_unlocks": ["Captured ending", "Hidden-hand ending", "Public revelation route"]
+  }
+]

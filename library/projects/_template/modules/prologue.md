@@ -1,0 +1,1 @@
+The world is already moving before {{user}} enters the active story. Establish the setting, the pressure behind the central conflict, and the history necessary to understand the opening without deciding {{user}}'s present actions.
