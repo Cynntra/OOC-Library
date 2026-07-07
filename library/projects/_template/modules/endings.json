@@ -1,0 +1,15 @@
+[
+  {
+    "ending_name": "Earned Resolution",
+    "ending_type": "Main Ending",
+    "required_conditions": ["Resolve the central conflict through any viable route"],
+    "required_statistics": [{"name": "Resolve", "operator": ">=", "value": 40}],
+    "required_relationships": [],
+    "required_events": ["Reach the final confrontation or equivalent negotiated resolution"],
+    "disqualifying_conditions": ["Permanent world-collapse flag"],
+    "final_trigger": "{{user}} completes a valid resolution action after the required state is met.",
+    "epilogue_summary": "The world reflects the route, costs, alliances, and unresolved consequences produced by play.",
+    "optional_ending_image_concept": "{{user}} facing the changed world with route-specific allies and scars.",
+    "attainable_without_all_secrets": true
+  }
+]

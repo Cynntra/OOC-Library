@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ooc/project.schema.json",
+  "title": "OOC Project Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "slug",
+    "title",
+    "status",
+    "creation_mode",
+    "genre",
+    "content_rating",
+    "user_role",
+    "central_conflict",
+    "character_limits",
+    "modules"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$|^_template$"},
+    "title": {"type": "string", "minLength": 1},
+    "status": {"enum": ["template", "draft", "review", "ready", "archived"]},
+    "creation_mode": {"enum": ["FULL PACKAGE", "MODULE ONLY", "EXPANSION", "CONVERSION", "QA AND REPAIR"]},
+    "genre": {"type": "string", "minLength": 1},
+    "content_rating": {"type": "string", "minLength": 1},
+    "user_role": {"type": "string", "minLength": 1},
+    "central_conflict": {"type": "string", "minLength": 1},
+    "character_limits": {"type": "object"},
+    "modules": {"type": "object"}
+  },
+  "additionalProperties": true
+}

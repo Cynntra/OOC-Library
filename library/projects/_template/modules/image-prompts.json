@@ -1,0 +1,16 @@
+[
+  {
+    "number": 1,
+    "subject": "Template Character",
+    "setting": "Project-specific environment",
+    "composition": "Single-character portrait with readable silhouette",
+    "pose_or_action": "A pose reflecting the character's current motive",
+    "appearance_details": "Preserve age, build, face, hair, eyes, clothing, accessories, markings, injuries, and species traits.",
+    "lighting": "Project-consistent cinematic lighting",
+    "visual_style": "Original anime and webnovel key art",
+    "mood": "Tense and purposeful",
+    "negative_constraints": ["No collage", "No duplicate subjects", "No age drift", "No palette drift", "No extra limbs"],
+    "short_prompt": "Original anime portrait of the Template Character in the project setting.",
+    "detailed_prompt": "Create a single-subject original anime key-art portrait. Preserve every approved visual trait and the shared project palette. Use a readable silhouette, setting-specific environmental detail, and no unapproved costume or anatomy changes."
+  }
+]

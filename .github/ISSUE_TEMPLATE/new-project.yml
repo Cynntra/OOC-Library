@@ -1,0 +1,56 @@
+name: New OOC project
+description: Define a new OOC content package
+title: "[Project] "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: creation_mode
+    attributes:
+      label: Creation mode
+      options:
+        - FULL PACKAGE
+        - MODULE ONLY
+        - EXPANSION
+        - CONVERSION
+        - QA AND REPAIR
+    validations:
+      required: true
+  - type: input
+    id: project_title
+    attributes:
+      label: Project title
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: Core concept
+      description: Premise, genre, tone, setting, main conflict, and starting situation.
+    validations:
+      required: true
+  - type: textarea
+    id: user_role
+    attributes:
+      label: User role and knowledge
+      description: Who `{{user}}` is, what is known initially, and the initial or long-term goal.
+    validations:
+      required: true
+  - type: textarea
+    id: modules
+    attributes:
+      label: Required modules
+      description: List requested modules or state Full Package.
+    validations:
+      required: true
+  - type: textarea
+    id: canon
+    attributes:
+      label: Existing canon and forbidden elements
+  - type: textarea
+    id: endings
+    attributes:
+      label: Ending requirements
+  - type: textarea
+    id: visuals
+    attributes:
+      label: Visual direction

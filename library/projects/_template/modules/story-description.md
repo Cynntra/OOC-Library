@@ -1,0 +1,1 @@
+A modular OOC story package in which {{user}} can pursue the central conflict through exploration, alliances, negotiation, risk, or refusal. Replace this template text with the project-specific background, plot, and essential public details while keeping hidden information in the continuity ledger.

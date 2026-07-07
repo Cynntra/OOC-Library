@@ -1,0 +1,1 @@
+An active problem unfolds within reach of {{user}}. Present sensory detail, a visible consequence, at least one character pursuing an independent goal, and enough uncertainty for {{user}} to respond freely without assigned dialogue, emotion, or action.

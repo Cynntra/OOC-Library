@@ -1,0 +1,8 @@
+[project]
+name = "ooc-library-tools"
+version = "0.1.0"
+description = "Validation and indexing tools for OOC: The Playable Anime content packages"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
